@@ -1,0 +1,16 @@
+C:\Users\varva\Desktop\Фитнес зал\bin\Debug\Фитнес зал.exe.config
+C:\Users\varva\Desktop\Фитнес зал\bin\Debug\Фитнес зал.exe
+C:\Users\varva\Desktop\Фитнес зал\bin\Debug\Фитнес зал.pdb
+C:\Users\varva\Desktop\Фитнес зал\obj\Debug\Фитнес зал.csproj.AssemblyReference.cache
+C:\Users\varva\Desktop\Фитнес зал\obj\Debug\Фитнес_зал.Form1.resources
+C:\Users\varva\Desktop\Фитнес зал\obj\Debug\Фитнес_зал.Properties.Resources.resources
+C:\Users\varva\Desktop\Фитнес зал\obj\Debug\Фитнес зал.csproj.GenerateResource.cache
+C:\Users\varva\Desktop\Фитнес зал\obj\Debug\Фитнес зал.csproj.CoreCompileInputs.cache
+C:\Users\varva\Desktop\Фитнес зал\obj\Debug\Фитнес зал.exe
+C:\Users\varva\Desktop\Фитнес зал\obj\Debug\Фитнес зал.pdb
+C:\Users\varva\Desktop\Фитнес зал\obj\Debug\Фитнес зал.exe.config
+C:\Users\varva\Desktop\Фитнес зал\obj\Debug\Фитнес_зал.Form2.resources
+C:\Users\varva\Desktop\Фитнес зал\obj\Debug\Фитнес_зал.Form3.resources
+C:\Users\varva\Desktop\Фитнес зал\bin\Debug\FC.accdb
+C:\Users\varva\Desktop\Фитнес зал\obj\Debug\Фитнес_зал.Form4.resources
+C:\Users\varva\Desktop\Фитнес зал\obj\Debug\Фитнес_зал.Form5.resources
